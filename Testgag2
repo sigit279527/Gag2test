@@ -1,0 +1,143 @@
+getgenv().Config = {
+    ["Planting"] = {
+        ["Seeds To Plant"] = {
+    ["Carrot"]=50,
+    ["Strawberry"]=30,
+    ["Blueberry"]=25,
+    ["Tulip"]=10,
+    ["Tomato"]=40,
+    ["Apple"]=25,
+
+    ["Bamboo"]=60,
+    ["Corn"]=25,
+    ["Cactus"]=25,
+    ["Pineapple"]=25,
+    ["Mushroom"]=35,
+    ["Green Bean"]=25,
+    ["Banana"]=25,
+
+    ["Grape"]=35,
+    ["Coconut"]=35,
+    ["Mango"]=35,
+    ["Dragon Fruit"]=35,
+
+    ["Acorn"]=20,
+    ["Cherry"]=20,
+    ["Sunflower"]=25,
+    ["Venus Fly Trap"]=30,
+    ["Pomegranate"]=30,
+    ["Poison Apple"]=25,
+    ["Moon Bloom"]=30,
+    ["Dragon's Breath"]=30,
+    ["Ghost Pepper"]=30,
+    ["Poison Ivy"]=25,
+    ["Baby Cactus"]=20,
+    ["Glow Mushroom"]=30,
+
+    ["Romanesco"]=35,
+    ["Horned Melon"]=35,
+},
+        ["Auto Buy Seeds"]=true,
+        ["Auto Plant"]=true,
+        ["Auto Upgrade Crops"]=true,
+        ["Expand Garden"]=true,
+    ["Collect Seed Packs"]=true,
+    },
+
+    ["Harvest"] = {
+        ["Auto Harvest"]=true,
+        ["Auto Sell"]=true,
+        ["Keep Mutated"]=false,
+        ["Wait For Mutations"]={},
+        ["Keep Favorites"]={ "Rainbow Seed", "Gold Seed" },
+    },
+
+    ["Gears"] = {
+        ["Use Sprinklers"]=true,
+        ["Sprinkler Stack"]=4,
+        ["Use Watering Can"]=true,
+        ["Buy Gears"]=true,
+        ["Gears To Buy"]={
+            "Super Sprinkler", "Legendary Sprinkler", "Rare Sprinkler", "Uncommon Sprinkler", "Common Sprinkler",
+            "Super Watering Can", "Common Watering Can",
+        },
+        ["Gears To Use"]={
+            "Super Sprinkler", "Legendary Sprinkler", "Rare Sprinkler", "Uncommon Sprinkler", "Common Sprinkler",
+            "Super Watering Can", "Common Watering Can",
+        },
+    },
+
+    ["Pets"] = {
+        ["Enable"]=true,
+        ["Buy Wild Pets"]=true,
+        ["Equip Best Pets"]=true,
+        ["Open Eggs"]=true,
+        ["Buy Pet Slots"]=true,
+        ["Max Pet Slots"]=6,
+        ["Unequip Others"]=false,
+        ["Pets To Buy"]={
+            "GoldenDragonfly",
+            "Unicorn",
+            "Monkey",
+            "Raccoon",
+            "BlackDragon",
+            "IceSerpent",
+            "Robin",
+            "Bee",
+            "Deer"
+        },
+        ["Pets To Equip"]={
+            "GoldenDragonfly",
+            "Unicorn",
+            "Monkey",
+            "Raccoon",
+            "BlackDragon",
+            "IceSerpent",
+            "Robin",
+            "Bee",
+            "Deer"
+        },
+    },
+    ["Mail"] = {
+        ["Enabled"]=false,
+        ["Send To Username"]="",
+        ["Note"]="",
+        ["Mail Instead Of Sell"]=false,
+        ["Mail Fruits"]=false,
+        ["Only These Fruits"]={},
+        ["Min Fruits To Send"]=20,
+
+        ["Mail Seeds"]=false,
+        ["Seeds To Mail"]={},
+
+        ["Mail Pets"]=false,
+        ["Pets To Mail"]={},
+    },
+
+    ["Money"] = {
+        ["Keep Money"]=0,
+        ["Stop Buying Seeds At"]=0,
+        ["Sell At Steven"]=false,
+    },
+    ["Codes"] = {
+        ["Auto Redeem"]=true,
+        ["List"]={ "TEAMGREENBEAN" }
+    },
+
+    ["Webhook"] = {
+        ["Enabled"]=false,
+        ["Your Discord ID"]="",
+        ["Your Private Webhook"]="",
+        ["Public Webhook"]="",
+        ["Only These"]={ "Mythic", "Super", "Legendary" }
+    },
+
+    ["Anti AFK"] = {
+        ["Enabled"]=true
+    },
+
+    ["Performance"] = {
+        ["Enabled"]=true,
+        ["FPS Cap"]=5
+    }, 
+}
